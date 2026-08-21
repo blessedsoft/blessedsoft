@@ -46,15 +46,3 @@ Experienced in IAM, cloud landing zones, Terraform, CI/CD, containerization, and
 
 ## Latest Blog
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@olajidesolomon11)
-
-
-## GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=blessedsoft&show_icons=true&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=blessedsoft&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=blessedsoft&layout=compact&hide_border=true" />
-</p>
