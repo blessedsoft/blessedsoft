@@ -3,7 +3,7 @@ Infrastructure Engineer | Cloud Engineer | DevSecOps
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/olajide-salami/)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@olajidesolomon11)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.linkedin.com/in/olajide-salami/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://olajide-salami.is-a.dev/)
 
 A cloud and DevSecOps engineer bridging development and operations, with expertise in secure cloud infrastructure, CI/CD automation, and reliable, scalable platform delivery.
 
