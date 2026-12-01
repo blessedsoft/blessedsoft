@@ -1,5 +1,5 @@
 ﻿# Olajide Salami
-Infrastructure Engineer | Cloud Engineer | DevSecOps
+Infrastructure Engineer | Cloud Engineer | DevSecOps Engineer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/olajide-salami/)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@olajidesolomon11)
@@ -7,7 +7,7 @@ Infrastructure Engineer | Cloud Engineer | DevSecOps
 
 A cloud and DevSecOps engineer bridging development and operations, with expertise in secure cloud infrastructure, CI/CD automation, and reliable, scalable platform delivery.
 
-Experienced in IAM, cloud landing zones, Terraform, CI/CD, containerization, and production operations. Passionate about building secure, observable, and cost efficient systems.
+Experienced in IAM, cloud landing zones, Terraform, CI/CD, containerization, and production operations. Passionate about building secure, observable, and cost-efficient systems.
 
 ## Skills
 - DevOps: Linux, Docker, Kubernetes, Terraform, CI/CD, Nginx
